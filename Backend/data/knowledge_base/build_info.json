@@ -1,0 +1,13 @@
+{
+  "pdfs_processed": 16,
+  "pdfs_skipped": 1,
+  "total_chunks": 813,
+  "index_path": "data\\knowledge_base",
+  "embed_model": "BAAI/bge-large-en-v1.5",
+  "skipped": [
+    "ilovepdf_merged.pdf"
+  ],
+  "built_at": "2026-02-26T06:24:29.219320Z",
+  "elapsed_seconds": 1093.5,
+  "model": "BAAI/bge-large-en-v1.5"
+}

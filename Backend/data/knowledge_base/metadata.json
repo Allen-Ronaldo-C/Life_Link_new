@@ -1,0 +1,138 @@
+{
+  "chunk_count": 813,
+  "pdf_count": 16,
+  "skipped_pdfs": [
+    "ilovepdf_merged.pdf"
+  ],
+  "embed_model": "BAAI/bge-large-en-v1.5",
+  "pdfs": [
+    {
+      "filename": "2020FFCPRStudentManualChngNtc-PDF.pdf",
+      "source_id": "aha_ffcpr_2020",
+      "title": "AHA Family & Friends CPR Student Manual 2020",
+      "pages": 3,
+      "words": 880,
+      "chunks": 3
+    },
+    {
+      "filename": "9789240114067-eng.pdf",
+      "source_id": "who_emergency_care_2023",
+      "title": "WHO Emergency Care Systems Framework",
+      "pages": 183,
+      "words": 52583,
+      "chunks": 241
+    },
+    {
+      "filename": "algorithmbls_adult_200624.pdf",
+      "source_id": "aha_bls_algorithm_2024",
+      "title": "AHA BLS Adult Algorithm 2024",
+      "pages": 1,
+      "words": 233,
+      "chunks": 1
+    },
+    {
+      "filename": "Cardiopulmonary resuscitation (CPR)_ First aid.pdf",
+      "source_id": "cpr_first_aid_ref",
+      "title": "Cardiopulmonary Resuscitation \u2014 First Aid Reference",
+      "pages": 6,
+      "words": 2625,
+      "chunks": 11
+    },
+    {
+      "filename": "CDC_s-Updated-Respiratory-Virus-Guidance_-What-to-Do-When-You-Are-Sick.pdf",
+      "source_id": "cdc_s_updated_respiratory_virus_guidance",
+      "title": "CDC_s-Updated-Respiratory-Virus-Guidance_-What-to-Do-When-You-Are-Sick",
+      "pages": 3,
+      "words": 1098,
+      "chunks": 5
+    },
+    {
+      "filename": "Circular HSC (SQSD) (NICE NG237) 9 24.pdf",
+      "source_id": "nice_ng237",
+      "title": "NICE NG237 Clinical Circular",
+      "pages": 5,
+      "words": 1203,
+      "chunks": 7
+    },
+    {
+      "filename": "Circular HSC (SQSD) (NICE NG239) 10 24.pdf",
+      "source_id": "nice_ng239",
+      "title": "NICE NG239 Clinical Circular",
+      "pages": 4,
+      "words": 1060,
+      "chunks": 5
+    },
+    {
+      "filename": "Circular HSC (SQSD) (NICE NG240) 15 24.pdf",
+      "source_id": "nice_ng240",
+      "title": "NICE NG240 Clinical Circular",
+      "pages": 5,
+      "words": 1255,
+      "chunks": 6
+    },
+    {
+      "filename": "Circular HSC (SQSD) (NICE NG241) 13 24.pdf",
+      "source_id": "nice_ng241",
+      "title": "NICE NG241 Clinical Circular",
+      "pages": 4,
+      "words": 1107,
+      "chunks": 5
+    },
+    {
+      "filename": "Circular HSC (SQSD) (NICE NG242) 18 24.pdf",
+      "source_id": "nice_ng242",
+      "title": "NICE NG242 Clinical Circular",
+      "pages": 4,
+      "words": 1038,
+      "chunks": 5
+    },
+    {
+      "filename": "Circular HSC (SQSD) (NICE NG243) 19 24.pdf",
+      "source_id": "nice_ng243",
+      "title": "NICE NG243 Clinical Circular",
+      "pages": 5,
+      "words": 1142,
+      "chunks": 6
+    },
+    {
+      "filename": "Circular HSC (SQSD) (NICE NG245).pdf",
+      "source_id": "nice_ng245",
+      "title": "NICE NG245 Clinical Circular",
+      "pages": 5,
+      "words": 1401,
+      "chunks": 6
+    },
+    {
+      "filename": "hghlghts_2020_ecc_guidelines_english.pdf",
+      "source_id": "aha_ecc_highlights_2020",
+      "title": "AHA 2020 ECC Guidelines Highlights",
+      "pages": 19,
+      "words": 10434,
+      "chunks": 44
+    },
+    {
+      "filename": "kleinman-et-al-2025-part-7-adult-basic-life-support-2025-american-heart-association-guidelines-for-cardiopulmonary (1).pdf",
+      "source_id": "aha_bls_part7_2025",
+      "title": "AHA 2025 Part 7: Adult Basic and Advanced Life Support",
+      "pages": 31,
+      "words": 23412,
+      "chunks": 82
+    },
+    {
+      "filename": "kleinman-et-al-2025-part-7-adult-basic-life-support-2025-american-heart-association-guidelines-for-cardiopulmonary.pdf",
+      "source_id": "aha_bls_part7_2025",
+      "title": "AHA 2025 Part 7: Adult Basic and Advanced Life Support",
+      "pages": 31,
+      "words": 23412,
+      "chunks": 82
+    },
+    {
+      "filename": "panchal-et-al-2020-part-3-adult-basic-and-advanced-life-support-2020-american-heart-association-guidelines-for.pdf",
+      "source_id": "aha_bls_part3_2020",
+      "title": "AHA 2020 Part 3: Adult Basic and Advanced Life Support",
+      "pages": 103,
+      "words": 85734,
+      "chunks": 304
+    }
+  ]
+}
